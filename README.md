@@ -9,7 +9,7 @@ To write a program to find the 1-norm, 2-norm and infinity norm of the matrix an
     2. Find the 2-norm of the matrix using np.linalg.norm()
 	3. Print the norm of the matrix in two decimal places.
 ## Program:
-<img width="1186" height="205" alt="image" src="https://github.com/user-attachments/assets/ef4e4bdf-a373-4132-a4ac-d9275462e4b6" />
+<img width="1223" height="816" alt="Screenshot 2026-12-06 170438" src="https://github.com/user-attachments/assets/a3e4b57f-b287-4092-9d74-f4a461c9bed9" />
 <img width="1260" height="877" alt="Screenshot 2026-12-06 170459" src="https://github.com/user-attachments/assets/737c8240-4d2c-46fc-be50-59c382ce930c" />
 <img width="1227" height="775" alt="Screenshot 2026-12-06 170517" src="https://github.com/user-attachments/assets/0b954756-3bec-4dd0-b47a-131284a3ad86" />
 
